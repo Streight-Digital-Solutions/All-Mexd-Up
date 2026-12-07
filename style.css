@@ -1,0 +1,231 @@
+/* 
+
+AUTHOR: Jesse Streight 
+CLIENT: ALL Mex'd Up
+
+*/
+
+
+
+/* ------------------- ROOT STYLES ------------------- */
+*{
+    margin:0;
+    padding:0;
+}
+
+:root{
+    --backdrop:#1e1d1d;
+    --backdrop-transparent:#1e1d1d71;
+    --section:#212121;
+    --main:#870202;
+    --second:#4d4c4c;
+    --accent:#1cad14;
+    --links:#fd0303;
+
+    --main-font:"Kablammo";
+    --second-font:"WindSong";
+}
+
+body{
+    background: var(--backdrop);
+}
+
+header{
+    display: flex;
+    background: var(--section);
+}
+
+section{
+    display: flex;
+    margin:2vw;
+    justify-self: center;
+    width:90%;
+    height:fit-content;
+    background: var(--section);
+    border-radius:2vw;
+}
+
+h1{
+    margin:4vw;
+    text-align: center;
+    font-size: 5vw;
+    color: var(--main);
+    font-family: var(--second-font);
+}
+
+h2{
+    
+    font-size: 5vw;
+    color: var(--main);
+    font-family: var(--main-font);  
+}
+
+p{
+    font-size: 2vw;
+    color: var(--main);
+    font-family: "Arial";
+}
+/* ------------------- NAVIGATION ------------------- */
+.shop-icon,.icon{
+    fill:var(--main);
+    margin:2vw;
+    height:5vw;
+    width:5vw;
+    &:hover{
+        fill:var(--links);
+    }
+}
+
+.menu-btn{
+    border:none;
+    background: none;
+    display: none;
+}
+
+.main-nav{
+    justify-content: center;
+    width: 100%;
+    display: flex;
+    margin-left:5vw;
+    a{
+        padding: 2vw 2vw;
+        text-align: center;
+        text-decoration: none;
+        font-family: var(--main-font);
+        font-size: 5vw;
+        color:var(--main);
+        &:hover{
+            color: var(--links)
+        }
+    }
+}
+
+.mobile-nav{
+    background: var(--backdrop-transparent);
+    border-radius:2vw;
+    display:none;
+    width:30%;
+    position: absolute;
+    top:0;
+    left:4vw;
+    a{
+        
+        color:var(--main);
+        font-family: var(--main-font);
+        text-decoration: none;
+        font-size: 7vw;
+        &:hover{
+            color: var(--links)
+        }
+
+    }
+}
+
+
+/* ------------------- HOME PAGE ------------------- */
+.logo{
+    display:block;
+    margin:0 auto;
+    width:50vw;
+}
+.image-left-wrapper{
+    margin:2vw;
+    padding:2vw;
+    border-radius: 2vw;
+    background: var(--main);
+}
+
+.text-right-wrapper{
+    margin:2vw;
+    width: 100%;
+}
+.menu-section{
+    margin:2vw;
+    padding:2vw;
+    background: var(--section);
+}
+.menu-item{
+    display: flex;
+}
+.menu-item-details{
+    width:80%
+}
+
+.food-img{
+    width: 40vw;
+    border-radius: 2vw;
+}
+
+/* ------------------- FOOTER ------------------- */
+
+footer{
+    display:block;
+    p{
+        font-size: 2vw;
+        color: var(--main);
+        font-family: "Arial";
+    }
+}
+
+.main-footer{
+    display: flex;
+}
+
+.hours{
+    margin: 0 auto;
+    justify-content: center;
+    width:35%;
+}
+
+.address{
+    padding: 0 2vw;
+    width:30%;
+}
+.address-link{
+    margin:0;
+    padding:0;
+    font-size: 2vw;
+    color: var(--main);
+    font-family: "Arial";
+    text-decoration: none;
+    &:hover{
+        color:var(--links);
+    }
+}
+
+.contact{
+    justify-content: center;
+    width:30%;
+}
+
+.social-icons{
+    margin: 0 3vw;
+}
+
+.copyright{
+    p{
+        font-size: 1.5vw;
+        text-align: center;
+    }
+    width:100%;
+}
+/* ------------------- SCREENS ------------------- */
+
+@media screen and (max-width:600px) {
+    .main-nav{
+        display: none;
+    }
+    .shop-icon{
+        position: absolute;
+        top:0;
+        right:0;
+    }
+    .mobile-nav{
+        display:none;
+    }
+
+    .menu-btn{
+        display: flex;
+    }
+    
+}
