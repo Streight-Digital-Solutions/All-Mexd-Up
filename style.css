@@ -15,7 +15,7 @@ CLIENT: ALL Mex'd Up
 
 :root{
     --backdrop:#1e1d1d;
-    --backdrop-transparent:#1e1d1d71;
+    --backdrop-transparent:#090909b7;
     --section:#212121;
     --main:#870202;
     --second:#4d4c4c;
@@ -113,14 +113,15 @@ p{
     display:none;
     width:30%;
     position: absolute;
-    top:0;
+    top:5vw;
     left:4vw;
     a{
-        
+        width: fit-content;
+        padding:2vw;
         color:var(--main);
         font-family: var(--main-font);
         text-decoration: none;
-        font-size: 7vw;
+        font-size: 9vw;
         &:hover{
             color: var(--links)
         }
@@ -264,10 +265,35 @@ footer{
 /* ------------------- SCREENS ------------------- */
 
 @media screen and (max-width:600px) {
+
+    *{
+        max-width: 600px;
+    }
+    section{
+        padding: 4vw 2vw;
+        display:block;
+    }
     .menu{
         display:block;
         padding:1vw 0vw;
         height:fit-content;
+    }
+    h1{
+        font-size: 10vw;
+    }
+    p{
+        font-size: 4vw;
+    }
+    .menu-section{
+        h1{
+            font-size: 9vw;
+        }
+        h2{
+            font-size:5vw;
+        }
+        p{
+            font-size: 4vw
+        }
     }
     .image-left-wrapper{
         display:block;
@@ -277,6 +303,11 @@ footer{
     .food-img{
         display: block;
         margin:0 auto;
+    }
+    .menu-img-wrapper{
+        width:50%;
+        margin: 0 auto;
+    
     }
     .menu-column{
         width:100%;
@@ -296,5 +327,43 @@ footer{
     .menu-btn{
         display: flex;
     }
+    .address,.contact,.hours{
+        h2{
+            font-size: 5vw;
+            text-align: center;
+        }
+        margin:0;
+        padding:1vw;
+        width:100%
+    }
+
+    footer{
+        .copyright p{
+            font-size: 3vw;
+        }
+    }
+    .main-footer{
+        display: block;
+
+        a,p,.address-link{
+            text-align: center;
+            font-size: 5vw;
+        }
+        .social-icons{
+            text-align: center;
+            display: block;
+            margin:0 auto;
+            justify-content: center;
+            align-items: center;
+        }
+        h2{
+            font-size: 8vw;
+        }
+    }
+    svg.icon,.shop-icon{
+        height:10vw;
+        width:10vw;
+    }
+
     
 }
