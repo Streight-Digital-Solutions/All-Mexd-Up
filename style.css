@@ -46,7 +46,7 @@ section{
 }
 
 h1{
-    margin:4vw;
+    margin-top:8vw;
     text-align: center;
     font-size: 5vw;
     color: var(--main);
@@ -54,8 +54,13 @@ h1{
 }
 
 h2{
-    
-    font-size: 5vw;
+    font-size: 3vw;
+    color: var(--main);
+    font-family: var(--main-font);  
+}
+h3{
+    text-align: center;
+    font-size: 1.9vw;
     color: var(--main);
     font-family: var(--main-font);  
 }
@@ -65,6 +70,8 @@ p{
     color: var(--main);
     font-family: "Arial";
 }
+
+
 /* ------------------- NAVIGATION ------------------- */
 .shop-icon,.icon{
     fill:var(--main);
@@ -128,37 +135,82 @@ p{
     margin:0 auto;
     width:50vw;
 }
+
+.food-img{
+    height:100%;
+    width: 100%;
+    border-radius: 2vw;
+}
+
 .image-left-wrapper{
-    margin:2vw;
+    margin:17vw 2vw;
     padding:2vw;
     border-radius: 2vw;
     background: var(--main);
+    width:50%
 }
 
 .text-right-wrapper{
     margin:2vw;
     width: 100%;
 }
+#featurable-060d65ff-9eff-491b-a192-1e596d2d85e7{
+    width:90%;
+    display:block;
+    margin:0 auto;
+    padding:0;
+}
+
+/* ------------------- MENU ------------------- */
+
+.menu{
+    display:flex;
+    background: #5c4242;
+    height:100%;
+}
+.menu-img-wrapper{
+    padding:2vw;
+    background: var(--main);
+    border-radius: 2vw;
+}
+.menu-img{
+    width:100%;
+    border-radius: 2vw;
+}
+
 .menu-section{
     margin:2vw;
     padding:2vw;
     background: var(--section);
 }
+.menu-column{
+    width:50%;
+    height:100%;
+
+}
 .menu-item{
+    padding:2vw 0;
     display: flex;
 }
+
+.menu-side,.menu-drink{
+    padding:1vw 0;
+    display: flex;
+
+}
+
 .menu-item-details{
     width:80%
 }
 
-.food-img{
-    width: 40vw;
-    border-radius: 2vw;
-}
+
 
 /* ------------------- FOOTER ------------------- */
 
 footer{
+    padding:2vw;
+    background: var(--section);
+    position: relative;
     display:block;
     p{
         font-size: 2vw;
@@ -212,6 +264,23 @@ footer{
 /* ------------------- SCREENS ------------------- */
 
 @media screen and (max-width:600px) {
+    .menu{
+        display:block;
+        padding:1vw 0vw;
+        height:fit-content;
+    }
+    .image-left-wrapper{
+        display:block;
+        margin: 0 auto;
+        width:50%
+    }
+    .food-img{
+        display: block;
+        margin:0 auto;
+    }
+    .menu-column{
+        width:100%;
+    }
     .main-nav{
         display: none;
     }
