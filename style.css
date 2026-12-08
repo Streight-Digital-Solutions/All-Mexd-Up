@@ -124,11 +124,22 @@ button{
         fill:var(--links);
     }
 }
-
+.shop-icon-active{
+    fill:var(--links);
+    margin:2vw;
+    height:3vw;
+    width:3vw;
+}
 .menu-btn{
     border:none;
     background: none;
     display: none;
+}
+
+
+nav a.active{
+    color:var(--links);
+    border-bottom: solid 2px var(--links);
 }
 
 .main-nav{
@@ -264,6 +275,9 @@ button{
 }
 
 .text-right-wrapper{
+    p{
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+    }
     margin:2vw;
     width: 100%;
 }
@@ -282,12 +296,20 @@ button{
     height:100%;
     h1{
         padding:0 0 2vw 0;
+        &:hover{
+            filter:drop-shadow(0 0 0.2rem #fdfcfc);
+            color: var(--links);
+        }
     }
     h2,h3{
         font-family: var(--regular-font);
     }
     h2{
-        padding: 0 0 1vw 0 
+        padding: 0 0 1vw 0;
+        &:hover{
+            filter:drop-shadow(0 0 0.2rem #fdfcfc);
+            color: var(--links);
+        }
     }
 }
 .menu-img-wrapper{
@@ -406,6 +428,42 @@ button{
     background: #000000;
     color:#ad9e14;
 }
+/* ------------------- CONTACT ------------------- */
+
+form{
+    width:90%;
+    display: block;
+}
+.form-headings{
+    font-size: 3vw;
+    margin:0;
+    padding: 2vw;
+}
+
+input, textarea{
+    width:50%;
+    margin: 0 auto;
+    display: block; 
+    background: #5b0101;
+    border:#5b0101;
+    color:#eeebeb;
+    border-radius:2vw;
+}
+input{
+    height:3vh;
+}
+textarea{
+    height:10vh;
+}
+.submit-button{
+    justify-content: center;
+    display:block;
+    margin: 2vw auto 5vw auto;
+    font-size: 2vw
+}
+
+
+
 
 /* ------------------- FOOTER ------------------- */
 
