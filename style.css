@@ -27,6 +27,7 @@ CLIENT: ALL Mex'd Up
     --main-font:"Kablammo";
     --second-font:"Dancing Script";
     --regular-font:"Dancing Script";
+    --regular-font2:"Cambria, Cochin, Georgia, Times, 'Times New Roman', serif";
 }
 
 body{
@@ -99,8 +100,9 @@ button{
     color:#000000;
     transition: background 2s;
     border: none;
+    font-family:var(--regular-font);
     a{
-        font-size: 2vw;
+        font-size: 3vw;
         color:#000000;
     }
     &:hover{
@@ -205,7 +207,7 @@ nav a.active{
 
 .featured-title{
     padding:0;
-    filter: drop-shadow(0 0 0.4rem #e9e6e6);
+    filter: drop-shadow(0 0 0.4rem #060606);
     &:hover{
         filter: drop-shadow(0 0 0.4rem #0c0c0c);
     }
@@ -235,7 +237,7 @@ nav a.active{
     h2{
          color:var(--accent);
     }
-    filter:drop-shadow(0 0 0.3rem #000000) 
+    filter:drop-shadow(0 0 0.3rem #fffefe) 
 }
 
 .item-card{
@@ -276,7 +278,7 @@ nav a.active{
 
 .text-right-wrapper{
     p{
-        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif
+        font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
     }
     margin:2vw;
     width: 100%;
@@ -492,14 +494,16 @@ footer{
 .address{
     padding: 0 2vw;
     width:30%;
+    text-align: center;
 }
 .address-link{
+    text-align: center;
+    text-decoration: underline #d60f0f;
     margin:0;
     padding:0;
     font-size: 2vw;
     color: var(--main);
     font-family: var(--regular-font);
-    text-decoration: none;
     &:hover{
         color:var(--links);
     }
@@ -558,7 +562,12 @@ footer{
         font-size: 5vw;
     }
     button{
-        font-size: 5vw;
+        width:90%;
+        height:3vh;
+        a{
+            font-size: 5vw;
+        }
+        
     }
 
     /* MENU */
@@ -622,6 +631,9 @@ footer{
 
     .item-title{
         font-size: 10vw;
+    }
+    button{
+
     }
 
 
