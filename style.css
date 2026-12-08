@@ -621,7 +621,7 @@ footer{
         display: none;
     }
 
-    .shop-icon{
+    .shop-icon,.shop-icon-active{
         position: absolute;
         top:0;
         right:0;
@@ -653,10 +653,6 @@ footer{
     .item-title{
         font-size: 10vw;
     }
-    button{
-
-    }
-
 
     /* STORE */
     .featured-items{
@@ -746,7 +742,7 @@ footer{
         }
     }
 
-    svg.icon,.shop-icon{
+    svg.icon,.shop-icon,.shop-icon-active{
         height:10vw;
         width:10vw;
     }
