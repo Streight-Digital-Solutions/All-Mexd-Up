@@ -510,6 +510,7 @@ footer{
 }
 
 .contact{
+    text-align: center;
     justify-content: center;
     width:30%;
 }
@@ -614,6 +615,8 @@ footer{
 
     .menu-btn{
         display: flex;
+        width: fit-content;
+        height:fit-content;
     }
 
     /* HOME PAGE */
@@ -668,7 +671,27 @@ footer{
         grid-gap:4vw;
         grid-template-columns: repeat(auto-fill, minmax(50%, 1fr));
     }
+    /* FORM */
+    form{
+        width:100%;
 
+    }
+    input,textarea{
+        width: 90%;
+    }
+    input{
+        height:4vh;
+    }
+    textarea{
+        height:10vh;
+    }
+    .form-headings{
+        font-size: 8vw;
+    }
+    .submit-button{
+        font-size: 5vw;
+        height:4vh;
+    }
     /* FOOTER */
     footer{
         .copyright p{
