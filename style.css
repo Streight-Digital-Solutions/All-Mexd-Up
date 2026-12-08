@@ -182,7 +182,7 @@ button{
     background: var(--backdrop);
     border-radius: 2vw;
     padding:2vw;
-    background-image: url("/images/taco2-b.png");
+    background-image: url("images/taco2-b.png");
     background-size: cover;
 }
 
@@ -335,7 +335,7 @@ button{
 
 }
 .featured-store-items-wrapper{
-    background-image: url(/images/backdrop2.jpg);
+    background-image: url(images/backdrop2.jpg);
     background-size: cover;
     border-radius: 2vw;
     padding:2vw;
@@ -358,6 +358,7 @@ button{
     border-radius:2vw;
 }
 .store-item-title{
+    font-size:3vw;
     margin:0;
     padding:0;
     width:100%;
@@ -400,6 +401,7 @@ button{
 }
 
 .store-order-btn{
+    font-size: 2vw;
     background: #000000;
     color:#ad9e14;
 }
