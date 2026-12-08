@@ -95,6 +95,7 @@ p{
 
 button{
     background-image: radial-gradient(var(--links),var(--main));
+    height:fit-content;
     border-radius:2vw;
     padding:0.5vw;
     color:#000000;
@@ -445,6 +446,9 @@ nav a.active{
 }
 
 .store-order-btn{
+    width:fit-content;
+    height:fit-content;
+    padding:1vw;
     font-size: 2vw;
     background: #000000;
     color:#ad9e14;
@@ -582,9 +586,8 @@ footer{
     }
     button{
         width:90%;
-        height:3vh;
         a{
-            font-size: 5vw;
+            font-size: 8vw;
         }
         
     }
