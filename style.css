@@ -324,11 +324,30 @@ nav a.active{
     border-radius: 2vw;
 }
 
-.menu-section{
+
+
+#left.menu-section,#right.menu-section{
     margin:2vw;
     padding:2vw;
     background: var(--backdrop-transparent);
+    border-radius: 5vw;
 }
+
+#left{
+    animation:enter-left 2s;
+    timeline-trigger-name: --t;
+    timeline-trigger-source: view();
+    animation-trigger: --t play-once;
+}
+#right{
+    animation:enter-right 2s;
+    timeline-trigger-name: --t;
+    timeline-trigger-source: view();
+    animation-trigger: --t play-once;
+
+}
+
+
 .menu-column{
     width:50%;
     height:100%;
@@ -452,7 +471,7 @@ input, textarea{
     border-radius:2vw;
 }
 input{
-    height:3vh;
+    height:5vh;
 }
 textarea{
     height:10vh;
@@ -480,9 +499,8 @@ footer{
         font-family: var(--regular-font);
     }
 }
-
 .main-footer{
-    display: flex;
+    display:flex;
 }
 
 .hours{
@@ -738,5 +756,15 @@ footer{
 /* ANIMATIONS */
 @keyframes fadeup{
   from{transform: translateY(100%); opacity:0}
+  to{opacity:1}
+}
+
+@keyframes enter-left{
+  from{transform: translateX(-20%); opacity:0}
+  to{opacity:1}
+}
+
+@keyframes enter-right{
+  from{transform: translateX(20%); opacity:0}
   to{opacity:1}
 }
