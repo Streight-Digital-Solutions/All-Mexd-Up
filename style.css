@@ -11,11 +11,13 @@ CLIENT: ALL Mex'd Up
 *{
     margin:0;
     padding:0;
+    text-decoration: none;
 }
 
 :root{
     --backdrop:#1e1d1d;
     --backdrop-transparent:#090909b7;
+    --backdrop2:#241c1c;
     --section:#212121;
     --main:#870202;
     --second:#4d4c4c;
@@ -24,15 +26,17 @@ CLIENT: ALL Mex'd Up
 
     --main-font:"Kablammo";
     --second-font:"WindSong";
+    --regular-font:
 }
 
 body{
-    background: var(--backdrop);
+    background-image: url(/images/backdrop3.jpg);
+    background-repeat: no-repeat;
 }
 
 header{
     display: flex;
-    background: var(--section);
+    background: var(--backdrop-transparent);
 }
 
 section{
@@ -41,12 +45,23 @@ section{
     justify-self: center;
     width:90%;
     height:fit-content;
-    background: var(--section);
+    background: var(--backdrop-transparent);
     border-radius:2vw;
 }
 
+section.type2{
+    display: block;
+    margin:2vw;
+    justify-self: center;
+    width:90%;
+    height:fit-content;
+    background: var(--backdrop-transparent);
+    border-radius:2vw;
+}
+
+
 h1{
-    margin-top:8vw;
+    padding-top:8vw;
     text-align: center;
     font-size: 5vw;
     color: var(--main);
@@ -58,6 +73,7 @@ h2{
     color: var(--main);
     font-family: var(--main-font);  
 }
+
 h3{
     text-align: center;
     font-size: 1.9vw;
@@ -68,7 +84,28 @@ h3{
 p{
     font-size: 2vw;
     color: var(--main);
-    font-family: "Arial";
+    font-family: var(--regular-font);
+}
+
+
+button{
+    background-image: radial-gradient(var(--links),var(--main));
+    border-radius:2vw;
+    padding:0.5vw;
+    color:#000000;
+    transition: background 2s;
+    border: none;
+    a{
+        color:#000000;
+    }
+    &:hover{
+        filter: drop-shadow(0 0 0.2rem #000000);
+        color: var(--links);
+            a{
+            color: var(--links);
+            }
+        background-image: radial-gradient(#000000,var(--backdrop));
+    }
 }
 
 
@@ -108,20 +145,23 @@ p{
 }
 
 .mobile-nav{
+    text-align: right;
     background: var(--backdrop-transparent);
     border-radius:2vw;
     display:none;
-    width:30%;
+    width:50%;
     position: absolute;
-    top:5vw;
-    left:4vw;
+    top:19vw;
+    left:-9vw;
+    z-index: 2;
     a{
         width: fit-content;
-        padding:2vw;
+        padding:2vw 4vw;
         color:var(--main);
         font-family: var(--main-font);
         text-decoration: none;
         font-size: 9vw;
+        text-align: center;
         &:hover{
             color: var(--links)
         }
@@ -131,6 +171,71 @@ p{
 
 
 /* ------------------- HOME PAGE ------------------- */
+
+/* ------- FEATURED ITEMS -------- */
+.featured-items-wrapper{
+    background: var(--backdrop);
+    border-radius: 2vw;
+    padding:2vw;
+    background-image: url("/images/taco2-b.png");
+    background-size: cover;
+}
+
+.featured-items{
+    display: grid;
+    grid-gap:2vw;
+    grid-template-columns: repeat(auto-fill, minmax(30%, 1fr));
+}
+
+.featured-title{
+    filter: drop-shadow(0 0 0.4rem #e9e6e6);
+    &:hover{
+        filter: drop-shadow(0 0 0.4rem #0c0c0c);
+    }
+}
+.item-img{
+    width:100%;
+    border-radius:2vw;
+}
+.item-title{
+    margin:0;
+    padding:0;
+    width:100%;
+    font-family: var(--main-font);
+}
+.item-img-wrapper{
+    padding:1vw;
+    background: var(--accent);
+    border-radius:2vw;
+}
+.item-details{
+    text-align: center;
+    padding:2vw;
+}
+.item-price{
+    padding:3vw;
+    h2{
+         color:var(--accent);
+    }
+    filter:drop-shadow(0 0 0.3rem #000000) 
+}
+
+.item-card{
+    background-image:linear-gradient(#4441416d,#d5c9c9a4);
+    border-radius:2vw;
+    padding:2vw;
+    transition: background 2s;
+    &:hover{
+        .item-title{
+            color:var(--main);
+        }
+        .item-description p{
+            color:#cac4c4;
+        }
+        background: #000000;
+    }
+}
+
 .logo{
     display:block;
     margin:0 auto;
@@ -155,6 +260,7 @@ p{
     margin:2vw;
     width: 100%;
 }
+
 #featurable-060d65ff-9eff-491b-a192-1e596d2d85e7{
     width:90%;
     display:block;
@@ -203,20 +309,94 @@ p{
 .menu-item-details{
     width:80%
 }
+/* ------------------- STORE ------------------- */
+.store-title{
+    color:#ad9e14;
+    margin:0;
+    padding-bottom: 2vw;
+    filter:drop-shadow(0 0 0.1rem #000000);
 
+}
+.featured-store-items-wrapper{
+    background-image: url(/images/backdrop2.jpg);
+    background-size: cover;
+    border-radius: 2vw;
+    padding:2vw;
+}
 
+.featured-store-items{
+    display: grid;
+    grid-gap:2vw;
+    grid-template-columns: repeat(auto-fill, minmax(30%, 1fr));
+}
+.featured-store-item-title{
+    filter: drop-shadow(0 0 0.4rem #e9e6e6);
+    &:hover{
+        filter: drop-shadow(0 0 0.4rem #0c0c0c);
+    }
+}
+.store-item-img{
+    width:100%;
+    border-radius:2vw;
+}
+.store-item-title{
+    margin:0;
+    padding:0;
+    width:100%;
+    font-family: var(--main-font);
+}
+.store-item-img-wrapper{
+    padding:1vw;
+    background: var(--backdrop);
+    border-radius:2vw;
+}
+.store-item-details{
+    text-align: center;
+    padding:2vw;
+}
+.store-item-price{
+    padding:3vw;
+    h2{
+         color:#ad9e14;
+    }
+    filter:drop-shadow(0 0 0.3rem #000000) 
+}
+
+.store-item-card{
+    background-image:linear-gradient(#4441416d,#d5c9c9a4);
+    border-radius:2vw;
+    padding:2vw;
+    transition: background 2s;
+    &:hover{
+        .item-title{
+            color:var(--main);
+        }
+        .item-description p{
+            color:#cac4c4;
+        }
+        .store-item-title{
+            color:#ad9e14;
+        }
+        background: #000000;
+    }
+}
+
+.store-order-btn{
+    background: #000000;
+    color:#ad9e14;
+}
 
 /* ------------------- FOOTER ------------------- */
 
 footer{
     padding:2vw;
-    background: var(--section);
+    background: var(--backdrop-transparent);
     position: relative;
     display:block;
     p{
         font-size: 2vw;
         color: var(--main);
-        font-family: "Arial";
+        font-family: var(--regular-font);
     }
 }
 
@@ -239,7 +419,7 @@ footer{
     padding:0;
     font-size: 2vw;
     color: var(--main);
-    font-family: "Arial";
+    font-family: var(--regular-font);
     text-decoration: none;
     &:hover{
         color:var(--links);
@@ -266,24 +446,32 @@ footer{
 
 @media screen and (max-width:600px) {
 
+
+    /* BASE STYLES */
     *{
         max-width: 600px;
     }
+
     section{
         padding: 4vw 2vw;
         display:block;
     }
+
     .menu{
         display:block;
         padding:1vw 0vw;
         height:fit-content;
     }
+
     h1{
         font-size: 10vw;
     }
+
     p{
         font-size: 4vw;
     }
+
+    /* MENU */
     .menu-section{
         h1{
             font-size: 9vw;
@@ -295,31 +483,32 @@ footer{
             font-size: 4vw
         }
     }
-    .image-left-wrapper{
-        display:block;
-        margin: 0 auto;
-        width:50%
-    }
+
     .food-img{
         display: block;
         margin:0 auto;
     }
+
     .menu-img-wrapper{
         width:50%;
         margin: 0 auto;
-    
     }
+
     .menu-column{
         width:100%;
     }
+
+    /* NAVIGATION */
     .main-nav{
         display: none;
     }
+
     .shop-icon{
         position: absolute;
         top:0;
         right:0;
     }
+
     .mobile-nav{
         display:none;
     }
@@ -327,6 +516,60 @@ footer{
     .menu-btn{
         display: flex;
     }
+
+    /* HOME PAGE */
+    .image-left-wrapper{
+        display:block;
+        margin: 0 auto;
+        width:50%
+    }
+
+    #featurable-060d65ff-9eff-491b-a192-1e596d2d85e7{
+        width:100%;
+        margin:0;
+        padding:0;
+    }
+
+
+    /* STORE */
+    .featured-items{
+        grid-gap:2vw;
+        grid-template-columns: repeat(auto-fill, minmax(30%, 1fr));
+    }
+
+    .featured-store-items-wrapper{
+        h2{
+            font-size:200%;
+        }
+        .store-item-title{
+            font-size: 200%;
+        }
+        .store-order-btn{
+            font-size: 200%;
+        }
+        
+    }
+    .store-title{
+        margin: 4vw 0 0 0;
+    }
+
+    section.featured-store-items-wrapper{ 
+        margin:5vw 0;
+    }
+
+    .featured-store-items{
+        display: grid;
+        grid-gap:4vw;
+        grid-template-columns: repeat(auto-fill, minmax(50%, 1fr));
+    }
+
+    /* FOOTER */
+    footer{
+        .copyright p{
+            font-size: 3vw;
+        }
+    }
+        
     .address,.contact,.hours{
         h2{
             font-size: 5vw;
@@ -337,11 +580,6 @@ footer{
         width:100%
     }
 
-    footer{
-        .copyright p{
-            font-size: 3vw;
-        }
-    }
     .main-footer{
         display: block;
 
@@ -360,10 +598,9 @@ footer{
             font-size: 8vw;
         }
     }
+
     svg.icon,.shop-icon{
         height:10vw;
         width:10vw;
     }
-
-    
 }
