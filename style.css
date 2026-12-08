@@ -25,13 +25,13 @@ CLIENT: ALL Mex'd Up
     --links:#fd0303;
 
     --main-font:"Kablammo";
-    --second-font:"WindSong";
-    --regular-font:
+    --second-font:"Dancing Script";
+    --regular-font:"Dancing Script";
 }
 
 body{
     background-image: url(/images/backdrop3.jpg);
-    background-repeat: no-repeat;
+    background-repeat: repeat;
 }
 
 header{
@@ -47,6 +47,10 @@ section{
     height:fit-content;
     background: var(--backdrop-transparent);
     border-radius:2vw;
+    animation:fadeup 2s;
+    timeline-trigger-name: --t;
+    timeline-trigger-source: view();
+    animation-trigger: --t play-once;
 }
 
 section.type2{
@@ -113,8 +117,8 @@ button{
 .shop-icon,.icon{
     fill:var(--main);
     margin:2vw;
-    height:5vw;
-    width:5vw;
+    height:3vw;
+    width:3vw;
     &:hover{
         fill:var(--links);
     }
@@ -136,7 +140,7 @@ button{
         text-align: center;
         text-decoration: none;
         font-family: var(--main-font);
-        font-size: 5vw;
+        font-size: 3vw;
         color:var(--main);
         &:hover{
             color: var(--links)
@@ -188,6 +192,7 @@ button{
 }
 
 .featured-title{
+    padding:0;
     filter: drop-shadow(0 0 0.4rem #e9e6e6);
     &:hover{
         filter: drop-shadow(0 0 0.4rem #0c0c0c);
@@ -272,8 +277,16 @@ button{
 
 .menu{
     display:flex;
-    background: #5c4242;
     height:100%;
+    h1{
+        padding:0 0 2vw 0;
+    }
+    h2,h3{
+        font-family: var(--regular-font);
+    }
+    h2{
+        padding: 0 0 1vw 0 
+    }
 }
 .menu-img-wrapper{
     padding:2vw;
@@ -288,7 +301,7 @@ button{
 .menu-section{
     margin:2vw;
     padding:2vw;
-    background: var(--section);
+    background: var(--backdrop-transparent);
 }
 .menu-column{
     width:50%;
@@ -307,13 +320,16 @@ button{
 }
 
 .menu-item-details{
-    width:80%
+    width:80%;
+    p{
+        font-family: "Cabria";
+    }
 }
 /* ------------------- STORE ------------------- */
 .store-title{
     color:#ad9e14;
     margin:0;
-    padding-bottom: 2vw;
+    padding: 2vw;
     filter:drop-shadow(0 0 0.1rem #000000);
 
 }
@@ -322,6 +338,7 @@ button{
     background-size: cover;
     border-radius: 2vw;
     padding:2vw;
+    display: block;
 }
 
 .featured-store-items{
@@ -467,8 +484,19 @@ footer{
         font-size: 10vw;
     }
 
+    h2{
+        font-size:7vw;
+    }
+
+    h3{
+        font-size:5vw;
+    }
+
     p{
-        font-size: 4vw;
+        font-size: 5vw;
+    }
+    button{
+        font-size: 5vw;
     }
 
     /* MENU */
@@ -530,11 +558,15 @@ footer{
         padding:0;
     }
 
+    .item-title{
+        font-size: 10vw;
+    }
+
 
     /* STORE */
     .featured-items{
         grid-gap:2vw;
-        grid-template-columns: repeat(auto-fill, minmax(30%, 1fr));
+        grid-template-columns: repeat(auto-fill, minmax(50%, 1fr));
     }
 
     .featured-store-items-wrapper{
@@ -603,4 +635,11 @@ footer{
         height:10vw;
         width:10vw;
     }
+}
+
+
+/* ANIMATIONS */
+@keyframes fadeup{
+  from{transform: translateY(100%); opacity:0}
+  to{opacity:1}
 }
