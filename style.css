@@ -100,6 +100,7 @@ button{
     transition: background 2s;
     border: none;
     a{
+        font-size: 2vw;
         color:#000000;
     }
     &:hover{
